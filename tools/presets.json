@@ -1,0 +1,15 @@
+[
+  {"id": "Omarchy-Neutral-Contrast", "name": "Neutral", "outline": "#F6F7FA", "fill": "#272C34", "accent": "#58718F"},
+  {"id": "Omarchy-GreenObsidian-Contrast", "name": "Green Obsidian", "outline": "#8CDB9A", "fill": "#142D20", "accent": "#63C174"},
+  {"id": "Omarchy-OrangeObsidian-Contrast", "name": "Orange Obsidian", "outline": "#F5C7AB", "fill": "#26150C", "accent": "#D98C5F"},
+  {"id": "Omarchy-RedObsidian-Contrast", "name": "Red Obsidian", "outline": "#F6B3B8", "fill": "#270C12", "accent": "#DF6B73"},
+  {"id": "Omarchy-PurpleObsidian-Contrast", "name": "Purple Obsidian", "outline": "#E5C4F4", "fill": "#1C102B", "accent": "#B58AC8"},
+  {"id": "Omarchy-BlueObsidian-Contrast", "name": "Blue Obsidian", "outline": "#BDD7F8", "fill": "#0C182D", "accent": "#6596D1"},
+  {"id": "Omarchy-TealObsidian-Contrast", "name": "Teal Obsidian", "outline": "#B9ECE5", "fill": "#061D1A", "accent": "#5DB9AE"},
+  {"id": "Omarchy-GoldObsidian-Contrast", "name": "Gold Obsidian", "outline": "#F2DC9E", "fill": "#211B0A", "accent": "#D5B35C"},
+  {"id": "Omarchy-SilverObsidian-Contrast", "name": "Silver Obsidian", "outline": "#E8ECF0", "fill": "#1C2126", "accent": "#9BAAA0"},
+  {"id": "Omarchy-Lagoon-Contrast", "name": "Lagoon", "outline": "#D6F6FF", "fill": "#153442", "accent": "#238DB6"},
+  {"id": "Omarchy-Moss-Contrast", "name": "Moss", "outline": "#DCEEC3", "fill": "#253627", "accent": "#679350"},
+  {"id": "Omarchy-Lavender-Contrast", "name": "Lavender", "outline": "#F0E3FF", "fill": "#302541", "accent": "#956ACC"},
+  {"id": "Omarchy-Ember-Contrast", "name": "Ember", "outline": "#FFE3C0", "fill": "#421E1C", "accent": "#D16943"}
+]

@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="CursorSample.qml">CursorSample.qml</file>
+        <file alias="PaletteColorField.qml">PaletteColorField.qml</file>
+        <file alias="PaletteColorDialog.qml">PaletteColorDialog.qml</file>
+        <file alias="cursor-studio.svg">../share/cursor-studio.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>

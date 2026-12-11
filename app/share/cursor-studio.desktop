@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cursor Studio
+Comment=Browse, build, and select Bibata cursor palettes
+Exec=cursor-studio
+Icon=cursor-studio
+Terminal=false
+Categories=Settings;
+StartupWMClass=cursor-studio

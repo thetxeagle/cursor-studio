@@ -1,0 +1,40 @@
+{
+  "Omarchy-Neutral": {
+    "desc": "Graphite and porcelain cursors for light and dark desktops",
+    "dir": "svg/modern",
+    "colors": [
+      {
+        "match": "#00FF00",
+        "replace": "#272C34"
+      },
+      {
+        "match": "#0000FF",
+        "replace": "#F6F7FA"
+      },
+      {
+        "match": "#FF0000",
+        "replace": "#4B5665"
+      },
+      {
+        "match": "#F05024",
+        "replace": "#E0E6EE"
+      },
+      {
+        "match": "#FCB813",
+        "replace": "#AFBDCF"
+      },
+      {
+        "match": "#7EBA41",
+        "replace": "#8395AD"
+      },
+      {
+        "match": "#32A0DA",
+        "replace": "#58718F"
+      },
+      {
+        "match": "#FE0000",
+        "replace": "#D24B52"
+      }
+    ]
+  }
+}
