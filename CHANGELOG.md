@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2
+
+- Give both arrows a sharp click tip, rounded wing ends and a deeper curved notch across presets and custom palettes. Click points stay fixed.
+- Document the dependency rebuild triggers required when submitting or updating the Omarchy package.
+
 ## 0.4.1
 
 - Refresh the project homepage with current app screenshots, palette previews, and simpler install instructions.

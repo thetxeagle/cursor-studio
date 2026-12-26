@@ -24,6 +24,10 @@ cmake --install app/build --prefix "$HOME/.local"
 
 Open **Cursor Studio** from your app launcher.
 
+**Upgrading to 0.4.2** · Existing theme folders keep their artwork. To try the new arrows
+with your current colors, open **Custom builder**, enter the palette colors and choose
+a new name. Select **Build and install**, then choose the new theme for your next login.
+
 1. Choose a preset and select **Install preset**, or use **Custom builder** and select **Build and install**.
 2. On Omarchy, select **Use next login**. On other desktops, select the installed theme in your cursor settings.
 3. Sign in again to try the new cursor. **Clear selection** removes Cursor Studio’s next-login choice.

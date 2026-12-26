@@ -10,7 +10,9 @@ The retained tree under `vendor/bibata` contains the source artwork, metadata, g
 and its upstream notices. This distribution changes the palette and XCursor sizes,
 and patches the generator to use unique temporary files, check compiler errors,
 write explicit image delays, produce reproducible Hyprcursor archives, and add
-contrast borders to the Cursor Studio assets. Downstream changes are dated 2026-12-10.
+contrast borders to the Cursor Studio assets. The palette and renderer changes date to 2026-12-10.
+On 2026-12-25 Cursor Studio sharpened the left and right pointer tips.
+On 2026-12-26 Cursor Studio reshaped both arrows with a deeper curve and rounded wing ends.
 
 Bibata also credits the Wedge Loading Animation, Adwaita, DMZ, and Yaru.
 See the [original credits](https://github.com/ful1e5/Bibata_Cursor#credit).

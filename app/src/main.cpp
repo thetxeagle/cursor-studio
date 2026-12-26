@@ -19,7 +19,7 @@
 int main(int argc, char *argv[]) {
     QGuiApplication app(argc, argv);
     app.setApplicationName("cursor-studio");
-    app.setApplicationVersion("0.4.1");
+    app.setApplicationVersion("0.4.2");
 
     // Matches the window to cursor-studio.desktop, so the compositor (Wayland app_id)
     // and the launcher pick up the installed icon. The compiled-in copy covers

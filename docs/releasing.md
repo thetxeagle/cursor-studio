@@ -22,10 +22,20 @@ history when syncing a new snapshot.
 
 Prepare a source-based recipe for `cursor-studio` against the public tag and
 release assets. Set the source checksum to the exact archive that the recipe
-downloads. Include `.omarchy/package.json` with a GitHub release watch. Build
-and test it, then propose one package in a PR to `omacom/omarchy-pkgs` against
-its `master` branch. The Omarchy maintainers review and publish packages under
-their own channel process. [Omarchy package contribution guide](https://github.com/omacom/omarchy-pkgs#contributing)
+downloads. Include `.omarchy/package.json` with a GitHub release watch.
+
+Before opening or updating a package PR, compare the recipe's volatile
+dependencies with `rebuild_on` in that metadata. The current recipe needs
+`hyprcursor`, `qt6-base`, `qt6-declarative`, `qt6-svg`, and `qt6-wayland`.
+Update the list when the recipe changes so Omarchy can rebuild Cursor Studio
+when those packages are upgraded. In the package-repo checkout, validate with
+`tests/package-metadata.sh` and `bin/sync-rebuilds --self-test`.
+[Omarchy rebuild triggers](https://github.com/omacom/omarchy-pkgs/blob/master/docs/rebuild-triggers.md)
+
+Build and test the recipe, then propose one package in a PR to
+`omacom/omarchy-pkgs` against its `master` branch. The Omarchy maintainers
+review and publish packages under their own channel process.
+[Omarchy package contribution guide](https://github.com/omacom/omarchy-pkgs#contributing)
 
 Cursor Studio is a standalone app. The Omarchy Plugin Marketplace submission
 form is for shell plugins. The community Omarchy Apps catalog indexes
